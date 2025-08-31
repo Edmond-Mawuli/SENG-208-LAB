@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2025-08-31T18:00:00.000Z" agent="5.0 (compatible)" etag="abcd" version="20.4.3" type="device">
+  <diagram id="airbnb-features-diagram" name="Airbnb Backend Features">
+    <![CDATA[
+    <mxGraphModel dx="1600" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1000">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- Central box -->
+        <mxCell id="core" value="Core Backend\nServices" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EBF5FF;strokeColor=#1E78C8;fontSize=16;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="640" y="420" width="320" height="120" as="geometry" />
+        </mxCell>
+
+        <!-- Modules -->
+        <mxCell id="m1" value="User Auth &amp; Profiles" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F5FA;strokeColor=#3C3C3C;" vertex="1" parent="1">
+          <mxGeometry x="60" y="120" width="300" height="110" as="geometry" />
+        </mxCell>
+
+        <mxCell id="m2" value="Property Management\nListings, Images, Pricing" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F5FA;strokeColor=#3C3C3C;" vertex="1" parent="1">
+          <mxGeometry x="1240" y="120" width="300" height="110" as="geometry" />
+        </mxCell>
+
+        <mxCell id="m3" value="Search &amp; Discovery\nFilters, Geolocation" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F5FA;strokeColor=#3C3C3C;" vertex="1" parent="1">
+          <mxGeometry x="60" y="730" width="300" height="110" as="geometry" />
+        </mxCell>
+
+        <mxCell id="m4" value="Booking Engine\nAvailability, Calendar" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F5FA;strokeColor=#3C3C3C;" vertex="1" parent="1">
+          <mxGeometry x="1240" y="730" width="300" height="110" as="geometry" />
+        </mxCell>
+
+        <mxCell id="m5" value="Payments &amp; Billing\nStripe/PayPal, Refunds" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F5FA;strokeColor=#3C3C3C;" vertex="1" parent="1">
+          <mxGeometry x="360" y="440" width="300" height="110" as="geometry" />
+        </mxCell>
+
+        <mxCell id="m6" value="Messaging &amp; Notifications\nEmail/SMS/Webhooks" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F5FA;strokeColor=#3C3C3C;" vertex="1" parent="1">
+          <mxGeometry x="980" y="440" width="300" height="110" as="geometry" />
+        </mxCell>
+
+        <mxCell id="m7" value="Reviews &amp; Ratings\nModeration, Trust" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F5FA;strokeColor=#3C3C3C;" vertex="1" parent="1">
+          <mxGeometry x="600" y="80" width="300" height="110" as="geometry" />
+        </mxCell>
+
+        <mxCell id="m8" value="Admin &amp; Reporting\nAnalytics, Audits" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F5FA;strokeColor=#3C3C3C;" vertex="1" parent="1">
+          <mxGeometry x="600" y="760" width="300" height="110" as="geometry" />
+        </mxCell>
+
+        <!-- Connectors from core to modules -->
+        <mxCell id="e1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#646464;" edge="1" source="core" target="m1" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#646464;" edge="1" source="core" target="m2" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#646464;" edge="1" source="core" target="m3" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#646464;" edge="1" source="core" target="m4" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#646464;" edge="1" source="core" target="m5" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#646464;" edge="1" source="core" target="m6" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#646464;" edge="1" source="core" target="m7" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#646464;" edge="1" source="core" target="m8" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Footer note box -->
+        <mxCell id="footer" value="Key non-functional requirements: Scalability, Security, Caching (Redis), Backups, Monitoring &amp; Logging, CI/CD" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#C8C8C8;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="840" width="1520" height="100" as="geometry" />
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+    ]]>
+  </diagram>
+</mxfile>
